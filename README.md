@@ -14,11 +14,9 @@ web
 
 ## Run it
 
-This workspace example expects the `ifx-kotlin` checkout next to this folder and iFX `0.0.9` published to Maven Local.
-
 ```bash
 # terminal 1
-./kotlin run -m todo.subsystem.local
+./kotlin run
 
 # terminal 2
 cd web
@@ -27,8 +25,6 @@ npm run dev
 ```
 
 Open the Vite URL printed in terminal 2. The iFX Service Explorer is available at <http://localhost:31337>.
-
-Use `TODO_RSOCKET_PORT`, `TODO_JSON_RPC_PORT`, and matching `VITE_IFX_URL` values if those ports are occupied.
 
 ## Generate the SDK
 
