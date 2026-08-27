@@ -1,0 +1,7 @@
+modules:
+  - todo.access.task.contract
+  - todo.access.task.service
+  - todo.manager.list.contract
+  - todo.manager.list.service
+  - todo.subsystem.local
+

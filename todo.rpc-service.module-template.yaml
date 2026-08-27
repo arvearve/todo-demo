@@ -1,0 +1,12 @@
+settings:
+  kotlin:
+    ksp:
+      processors:
+        - sonat:ifx.subsystem.ksp:0.0.9
+    compilerPlugins:
+      - id: ifx.rpc.compiler
+        dependency: sonat:ifx-rpc-compiler-plugin:0.0.9
+
+dependencies:
+  - sonat:ifx.proxy-factory.contract:0.0.9: exported
+

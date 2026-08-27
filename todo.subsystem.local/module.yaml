@@ -1,0 +1,25 @@
+apply: [ ../todo.module-template.yaml ]
+
+product:
+  type: jvm/app
+
+settings:
+  jvm:
+    mainClass: todo.subsystem.local.MainKt
+  kotlin:
+    ksp:
+      processors:
+        - sonat:ifx.subsystem.ksp:0.0.9
+        - sonat:ifx.rpc.typescript.ksp:0.0.9
+    compilerPlugins:
+      - id: ifx.rpc.compiler
+        dependency: sonat:ifx-rpc-compiler-plugin:0.0.9
+
+dependencies:
+  - ../todo.access.task.contract
+  - ../todo.access.task.service
+  - ../todo.manager.list.contract
+  - ../todo.manager.list.service
+  - sonat:ifx.proxy-factory.rsocket:0.0.9
+  - sonat:ifx.subsystem:0.0.9
+

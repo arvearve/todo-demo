@@ -1,0 +1,21 @@
+settings:
+  jvm:
+    jdk:
+      version: 21
+    release: 21
+  kotlin:
+    version: 2.4.10
+    serialization: enabled
+
+repositories:
+  - id: github
+    publish: true
+    resolve: true
+    url: https://maven.pkg.github.com/Sonat-Consulting-Trondheim/ifx.kotlin
+    credentials:
+      file: repository-credentials.properties
+      usernameKey: github.username
+      passwordKey: github.token
+dependencies:
+  - org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2: exported
+  - $kotlin.serialization.json

@@ -1,0 +1,15 @@
+apply: [ ../todo.module-template.yaml ]
+
+product:
+  type: lib
+  platforms: [ jvm ]
+
+settings:
+  kotlin:
+    ksp:
+      processors:
+        - sonat:ifx.contract.ksp:0.0.9
+
+dependencies:
+  - sonat:ifx.service:0.0.9: exported
+

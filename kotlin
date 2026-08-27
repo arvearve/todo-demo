@@ -1,0 +1,16 @@
+#!/bin/sh
+set -eu
+
+# Kept in sync with the sibling iFX wrapper so Kotlin Toolchain can verify this wrapper.
+kotlin_cli_version=0.12.0-dev-4235
+kotlin_cli_sha256=bdca33fe80a31082636fbd68e58ccf6ef620a478faca5a28d2f1dc8984286ebd
+
+script_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+workspace_wrapper="$script_dir/../ifx-kotlin/kotlin"
+
+if [ ! -x "$workspace_wrapper" ]; then
+  echo "This example expects the iFX checkout at ../ifx-kotlin" >&2
+  exit 1
+fi
+
+exec "$workspace_wrapper" "$@"

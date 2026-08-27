@@ -1,0 +1,21 @@
+{
+  "name": "ifx-todo-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "../kotlin build -m todo.subsystem.local -p jvm && node scripts/sync-generated.mjs",
+    "backend": "../kotlin run -m todo.subsystem.local",
+    "dev": "npm run generate && vite",
+    "typecheck": "npm run generate && tsc --noEmit",
+    "build": "npm run generate && tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "@ifx/rpc-sdk": "file:../../ifx-kotlin/typescript/ifx-rpc-sdk",
+    "@ifx/rpc-sdk-rsocket": "file:../../ifx-kotlin/typescript/ifx-rpc-sdk-rsocket"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "7.3.6"
+  }
+}

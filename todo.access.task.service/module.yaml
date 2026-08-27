@@ -1,0 +1,9 @@
+apply: [ ../todo.module-template.yaml, ../todo.rpc-service.module-template.yaml ]
+
+product:
+  type: lib
+  platforms: [ jvm ]
+
+dependencies:
+  - ../todo.access.task.contract: exported
+

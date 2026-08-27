@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A minimal todo app built with iFX" />
+    <title>iFX Todo</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="eyebrow">iFX example</span>
+        <h1>Things to do</h1>
+        <p>One access, one manager, one generated SDK.</p>
+      </header>
+
+      <form id="add-task-form">
+        <label class="sr-only" for="task-title">New task</label>
+        <input id="task-title" name="title" placeholder="What needs doing?" autocomplete="off" required />
+        <button type="submit">Add task</button>
+      </form>
+
+      <p id="message" role="status" aria-live="polite">Connecting…</p>
+      <ul id="task-list" aria-label="Todo list"></ul>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
+
